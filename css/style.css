@@ -98,7 +98,11 @@ a {
 
 /* ========== HERO ==========*/
 .hero-section {
-    padding: 8rem 1rem 6rem;
+    padding: 12rem 1rem 8rem;
+    background-image: linear-gradient(to bottom, rgba(13, 27, 42, 0.9)0%, rgba(13, 27, 42, 0.5)50%, rgba(13, 27, 42, 1)100%), url('../assets/hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 .hero-content {
     display: flex;
