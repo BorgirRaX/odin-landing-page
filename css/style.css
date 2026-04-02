@@ -288,6 +288,34 @@ a {
     border-color: var(--color-primary);
 }
 
+/* ========== QUOTE ========== */
+.quote-section {
+    padding: 6rem 1rem;
+    background-color: color-mix(in srgb, var(--color-surface) 50%, var(--color-bg));
+}
+.quote-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.quote-text {
+    font-size: 2rem;
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+    color: var(--color-text);
+}
+.quote-author {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    align-self: flex-end;
+}
+
 /* ========== SKILLS ========== */
 .skills-container {
     display: flex;
@@ -365,13 +393,24 @@ a {
     border: 2px solid var(--color-surface); 
     color: var(--color-primary); 
     background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 .platform-pill:hover {
     background-color: var(--color-surface);
     color: var(--color-text);
     transform: translateY(-3px);
 }
-
+.platform-pill svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    fill: var(--color-text);
+    transition: all 0.5s ease;
+}
+.platform-pill:hover svg {
+    fill: var(--color-primary);
+}
 /* ========== FOOTER ========== */
 .main-footer {
     padding: 1rem 0;
